@@ -1,0 +1,150 @@
+body {
+  background-color: #1b1b1b;
+  padding: 0px;
+  margin: 0px;
+  font-family: "Shantell Sans", cursive;
+}
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 50%;
+  height: 80vh;
+  margin: 10vh auto;
+}
+.header {
+  background-color: #c6c6c636;
+  color: white;
+  width: 175px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0px 5px 13px rgba(0, 0, 0, 0.2);
+}
+.board {
+  padding: 40px;
+  background-color: #ebd444;
+  width: 200px;
+  height: 200px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  grid-template-rows: repeat(3, auto);
+  border: 10px solid #4d4d4d;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border: 3px solid rgba(0, 0, 0, 0.8);
+  transition-property: all;
+  transition-duration: 0.5s;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1b1b1b;
+}
+.square:hover {
+  cursor: pointer;
+  background-color: #c6b439;
+}
+.square:nth-child(1) {
+  border-top: none;
+  border-left: none;
+}
+.square:nth-child(2) {
+  border-top: none;
+}
+.square:nth-child(3) {
+  border-top: none;
+  border-right: none;
+}
+.square:nth-child(4) {
+  border-left: none;
+}
+.square:nth-child(5) {
+}
+.square:nth-child(6) {
+  border-right: none;
+}
+.square:nth-child(7) {
+  border-bottom: none;
+  border-left: none;
+}
+.square:nth-child(8) {
+  border-bottom: none;
+}
+.square:nth-child(9) {
+  border-bottom: none;
+  border-right: none;
+}
+button {
+  background-color: rgb(84 60 172);
+  color: white;
+  padding: 8px 25px;
+  border-radius: 25px;
+  border-style: none;
+  font-size: 20px;
+  box-shadow: 0px 5px 13px rgba(0, 0, 0, 0.2);
+  transition-property: all;
+  transition-duration: 0.5s;
+  font-family: "Shantell Sans", cursive;
+}
+button:hover {
+  cursor: pointer;
+  box-shadow: 0px 20px 15px rgba(0, 0, 0, 0.5);
+  background: rgb(137, 105, 240);
+}
+
+@media (max-width: 768px) {
+  .parent {
+    width: 90%;
+    height: 70vh;
+  }
+  .board {
+    width: 180px;
+    height: 180px;
+    padding: 30px;
+  }
+  .square {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+  button {
+    font-size: 16px;
+    padding: 6px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .parent {
+    width: 95%;
+    height: 60vh;
+  }
+  .board {
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+  }
+  .square {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+  .header {
+    width: 150px;
+    height: 40px;
+    font-size: 14px;
+  }
+  button {
+    font-size: 14px;
+    padding: 5px 15px;
+  }
+}
